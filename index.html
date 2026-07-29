@@ -1,0 +1,111 @@
+<!--
+ArcticPubliser Demo — index.html
+Demoside som publiseres automatisk av ArcticPubliser ved git push.
+Endre teksten i denne filen for å se publiseringen skje.
+Plassering : /home/arcticreply/public_html/demo.arcticreply.no/index.html
+Dato       : 29.07.2026 19:08
+Utviklet av: Tormod Kvisvik
+Firma      : Kvisvik Nettutvikling · org.nr 981309820
+Web        : https://kvisvik.no
+E-post     : kundeservice@kvisvik.no
+ArcticPubliser er et produkt av Kvisvik Nettutvikling.
+Git-push-til-publisering for cPanel/VPS-hosting, med AI-sammendrag
+av hver endring på vanlig norsk — uten eksterne CI/CD-tjenester.
+https://demo.arcticreply.no
+-->
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArcticPubliser — demoside</title>
+<meta name="description" content="Denne siden publiseres automatisk hver gang det pushes til Git.">
+<style>
+  :root {
+    --bg:    #080c10;
+    --kort:  rgba(255,255,255,.04);
+    --kant:  rgba(255,255,255,.09);
+    --tekst: #e8edf2;
+    --dempet:#95a1ad;
+    --blaa:  #5aa0ff;
+    --gronn: #29c76f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--tekst);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh; display: grid; place-items: center; padding: 32px 20px;
+  }
+  .kort {
+    max-width: 620px; width: 100%;
+    background: var(--kort); border: 1px solid var(--kant);
+    border-radius: 18px; padding: clamp(28px, 5vw, 48px);
+  }
+  .merke {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: .82rem; color: var(--gronn);
+    background: rgba(41,199,111,.1); border: 1px solid rgba(41,199,111,.25);
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 22px;
+  }
+  .prikk { width: 7px; height: 7px; border-radius: 50%; background: var(--gronn); }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; margin: 0 0 14px; }
+  p  { color: var(--dempet); margin: 0 0 16px; }
+  .uthev { color: var(--tekst); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .88em; background: rgba(255,255,255,.06);
+    padding: 2px 7px; border-radius: 6px; color: var(--blaa);
+  }
+  .steg { margin: 26px 0 0; padding: 0; list-style: none; counter-reset: s; }
+  .steg li {
+    position: relative; padding: 0 0 14px 38px; counter-increment: s;
+    color: var(--dempet);
+  }
+  .steg li::before {
+    content: counter(s); position: absolute; left: 0; top: 1px;
+    width: 24px; height: 24px; border-radius: 50%;
+    background: rgba(90,160,255,.14); border: 1px solid rgba(90,160,255,.32);
+    color: var(--blaa); font-size: .78rem; font-weight: 600;
+    display: grid; place-items: center;
+  }
+  footer {
+    margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--kant);
+    font-size: .82rem; color: var(--dempet);
+  }
+  a { color: var(--blaa); }
+</style>
+</head>
+<body>
+
+<main class="kort">
+
+  <span class="merke"><span class="prikk"></span>Publisert automatisk</span>
+
+  <h1>Denne siden kom hit av seg selv.</h1>
+
+  <p>
+    Ingen FTP, ingen filopplasting, ingen «husk å legge den nye filen på serveren».
+    Teksten du leser nå ble lagt ut i det øyeblikket den ble lagret i Git.
+  </p>
+
+  <p class="uthev">Vil du se det skje?</p>
+
+  <ol class="steg">
+    <li>Endre en setning i <code>index.html</code></li>
+    <li>Kjør <code>git commit</code> og <code>git push</code></li>
+    <li>Oppdater denne siden — endringen er allerede her</li>
+    <li>
+      Se forklaringen på vanlig norsk på
+      <a href="https://publiser.arcticreply.no">publiser.arcticreply.no</a>
+    </li>
+  </ol>
+
+  <footer>
+    <strong>ArcticPubliser</strong> — et produkt av Kvisvik Nettutvikling<br>
+    org.nr 981309820 · <a href="mailto:kundeservice@kvisvik.no">kundeservice@kvisvik.no</a>
+  </footer>
+
+</main>
+
+</body>
+</html>
